@@ -1,0 +1,31 @@
+20250715	20:57:40	1152c8a2-072e-4527-93b6-65ade437734f	Error: Not allowed by CORS
+20250715	20:57:40	afbc5fba-2096-4434-98a8-3d3c8807f160	Error: Not allowed by CORS
+20250715	21:05:18	3032feeb-0934-4a24-a93e-9886296d7320	Error: ENOENT: no such file or directory, stat 'D:\D\TUT\nodejs_web_server\views\404.html'
+20250715	21:06:18	666788c5-c2d5-42be-8558-f97f7e4252d5	Error: ENOENT: no such file or directory, stat 'D:\D\TUT\nodejs_web_server\views\public\404.html'
+20250715	21:06:18	b9d1f17d-e773-4a21-8d42-d272085bf06b	Error: ENOENT: no such file or directory, stat 'D:\D\TUT\nodejs_web_server\views\public\404.html'
+20250715	21:06:19	53c27b5a-9018-4122-a0f7-f8e0807fc652	Error: ENOENT: no such file or directory, stat 'D:\D\TUT\nodejs_web_server\views\public\404.html'
+20250715	21:14:52	d935e69c-54f5-4a84-aff1-44af68c506cc	ReferenceError: sendFile is not defined
+20250715	21:14:52	9daef29b-a93b-44a0-b230-4e7943264a0f	ReferenceError: sendFile is not defined
+20250716	15:38:03	cf709246-86da-4032-a4e2-9e1eefe7043a	ForbiddenError: Forbidden
+20250716	15:40:46	d26cc71d-8eb0-41f7-b73a-eedd3923a856	ForbiddenError: Forbidden
+20250716	16:30:33	cba4fa04-a535-4737-b360-a1ccf230554e	TypeError: path must be absolute or specify root to res.sendFile
+20250716	16:30:34	03e3825a-5d9c-4edb-8920-6761be32e309	TypeError: path must be absolute or specify root to res.sendFile
+20250716	16:30:34	c4a2f18c-7c2e-4724-8d88-a1ee4f31d417	TypeError: path must be absolute or specify root to res.sendFile
+20250716	19:46:37	e3e46801-7ed4-44a1-83c7-3b348655dd39	TypeError: Cannot read properties of undefined (reading 'firstname')
+20250717	18:26:33	cadcfa4a-7bc2-439d-9c56-615417411488	Error: Not allowed by CORS
+20250717	18:26:48	8647ccc0-70f2-4911-84ce-f8ce90d00b9d	Error: Not allowed by CORS
+20250717	18:28:01	29f22a01-7f74-4ebd-895d-0d65f4921693	Error: Not allowed by CORS
+20250717	18:30:24	e00c390a-c310-4e6b-ad9d-40c760d198f4	Error: Not allowed by CORS
+20250717	18:30:27	c4ab165c-4d80-4b13-9666-9ee3e60d735f	Error: Not allowed by CORS
+20250717	18:30:55	7c0e7506-257e-4405-b724-02de080d0ec7	Error: Not allowed by CORS
+20250717	18:30:56	4b6f0be7-0acb-4ca1-8ff6-749a8c6e388a	Error: Not allowed by CORS
+20250717	18:30:56	3f500edb-aae8-4b7d-b708-6805b11d2145	Error: Not allowed by CORS
+20250717	18:30:56	016a9093-df2d-40c6-ab76-6da42cdf9b30	Error: Not allowed by CORS
+20250717	18:30:57	b27d6476-d28b-49fa-a1c7-736d3c2af340	Error: Not allowed by CORS
+20250717	18:30:57	7a26a661-c6c0-4330-bf59-9e8891c1b22a	Error: Not allowed by CORS
+20250719	15:49:06	e890d30f-5d82-45b2-87ee-467d9b33544f	Error: ENOENT: no such file or directory, stat 'D:\D\TUT\nodejs_web_server\public\views\404.html'
+20250719	18:02:43	71e64e12-6f0d-4b8e-a283-6796322c2da2	TypeError: Cannot destructure property 'user' of 'req.body' as it is undefined.
+20250723	14:17:55	5d436418-1117-4209-afa6-52d955e01326	TypeError: req.roles.map is not a function
+20250723	14:18:31	55015be3-e9d2-4f98-8b25-7435a4be8f28	TypeError: req.roles.map is not a function
+20250723	14:23:11	d8afac40-3525-4920-b96e-5d3a46668bc1	TypeError: req.roles.map is not a function
+20250727	00:38:17	0fff893a-3236-41d6-a144-ec3bb972a3ad	TypeError: User.findOne(...).exc is not a function
